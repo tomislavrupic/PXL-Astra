@@ -1,0 +1,16 @@
+# PXL ASTRA
+
+A binaural synthesizer from Pixel Records. Build a sound for each ear, let the two engines modulate each other, and move them independently around your head.
+
+**[Play all 148 sounds and watch both demos](https://tomislavrupic.github.io/PXL-Astra/)**
+
+| Version 0.8.0 | Formats |
+| --- | --- |
+| [Mac · Apple silicon](https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.0/PXL-ASTRA-macOS-arm64.zip) | Standalone, AU and VST3 · macOS 14.4+ · notarized |
+| [Windows · x64](https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.0/PXL-ASTRA-Windows-x64.zip) | Standalone and VST3 · Windows 10/11 · unsigned |
+
+[Installation and guide](Guide.md) · [Constellation index](Bank.csv) · [Release notes and checksums](https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.0)
+
+This repository hosts the product site and listening examples. The native instrument is distributed as a binary download. GitHub's automatic source archives contain the website.
+
+© Pixel Records

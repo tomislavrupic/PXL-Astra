@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PXL ASTRA — Binaural synthesizer · Pixel Records</title>
+<meta name="description" content="Play 148 sounds from PXL ASTRA. Two independent synth engines for your left and right ears. Standalone and plug-in downloads for Mac and Windows.">
+<meta property="og:image" content="https://tomislavrupic.github.io/PXL-Astra/media/orbits.png">
+<meta name="theme-color" content="#090b13"><link rel="icon" href="media/icon.png">
+<link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="sounds.js" defer></script><script src="player.js" defer></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3.8 21 12 6 20.2Z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M5 5v14m14 0L8 12l11-7z" fill="currentColor"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7-11 7z" fill="currentColor"/></symbol>
+<symbol id="hp" viewBox="0 0 24 24"><path d="M3 16v-5a9 9 0 0 1 18 0v5M3 13h4v8H5a2 2 0 0 1-2-2zM21 13h-4v8h2a2 2 0 0 0 2-2z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v15m-6-6 6 6 6-6M4 22h16"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="macIcon" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M16.5 1c.2 2.7-2 5-4.6 5.1C11.7 3.6 14 1 16.5 1ZM20 8.4c-4.7 2.8-3 8 .6 9.2-1.6 3.7-3.1 5.4-4.9 5.4-1.3 0-2.2-1-3.9-1s-2.6 1-4 1C4 23-1.1 10.3 5.4 7.1c2.8-1.4 4.7.4 6.4.4 2.2 0 5.1-2.8 8.2.9Z"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z" fill="currentColor" stroke="none"/></symbol>
+</defs></svg>
+<div class="universe" id="home">
+<canvas id="sky" aria-hidden="true"></canvas>
+<header class="wrap"><a class="brand" href="#home" aria-label="Pixel Records home"><svg viewBox="0 0 104 31"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M0 0H21Q34 0 34 11T21 22H9V31H0ZM9 8v6h12q4 0 4-3t-4-3ZM36 0h12l7 9 7-9h12L61 15l13 16H62l-7-9-7 9H36l13-16ZM78 0h9v23h17v8H78Z"/></svg><span>Pixel Records</span></a>
+<nav><a href="#sounds">Sounds</a><button data-film="flight">Watch demo</button><a href="#download" class="navDown">Download <svg><use href="#arrow"/></svg></a></nav></header>
+<main class="wrap hero">
+<section class="intro">
+<div class="eyebrow"><span class="led"></span>Binaural Synthesizer <b></b> V0.8.0</div>
+<h1 aria-label="PXL ASTRA"><svg viewBox="0 0 551 104" aria-hidden="true">
+<path fill="currentColor" stroke="none" d="M0 101 57 3l57 98H82L57 56 32 101ZM202 5v24h-60l60 45v27H107V77h59l-59-45V5ZM210 5h99v26h-35v70h-29V31h-35ZM318 5h70c23 0 32 14 32 32 0 15-7 25-20 29l26 35h-35l-34-53h28c11 0 11-18 0-18h-37v71h-30ZM421 101 478 3l57 98h-32l-25-45-25 45Z"/>
+<path fill="#ff674e" stroke="none" d="m528 0 4 16 17 5-17 4-4 17-5-17-16-4 16-5Z"/></svg></h1>
+<h2>One synth for each ear.</h2>
+<p>Build a sound in each channel. Let them shape each other’s tone, then set them in orbit around your head.</p>
+<div class="deck">
+<div class="screen">
+<button class="audition" aria-label="Play preset"><svg><use href="#play"/></svg></button>
+<div class="track"><div class="trackInfo"><span id="number"></span><strong id="name"></strong><small id="counter"></small></div>
+<div class="wave"><canvas id="waveform" aria-hidden="true"></canvas><input id="scrub" aria-label="Seek through sound" type="range" min="0" max="6" step=".01" value="0"></div></div>
+<div class="skip"><button id="prevSound" aria-label="Previous sound"><svg><use href="#prev"/></svg></button><button id="nextSound" aria-label="Next sound"><svg><use href="#next"/></svg></button></div>
+</div>
+<div class="caption"><span><svg><use href="#hp"/></svg>Headphones recommended</span><a href="#sounds">All 148 sounds ↘</a></div>
+</div>
+<div class="actions"><a href="#download" class="primary"><svg><use href="#arrow"/></svg>Download free</a><button data-film="flight" class="secondary"><svg><use href="#play"/></svg>Watch demo <small>0:30</small></button></div>
+<div class="platform">macOS &amp; Windows <i></i> Standalone · AU · VST3</div>
+</section>
+<section class="instrument" aria-label="Instrument views">
+<button class="panel" aria-label="Enlarge instrument"><img src="media/panel.png" fetchpriority="high" width="952" height="1272" alt="ASTRA’s two illuminated synthesis decks and central mixer"><span><svg><use href="#expand"/></svg></span></button>
+<div class="tabs"><button data-panel="panel" aria-pressed="true">Panel</button><button data-panel="cross" aria-pressed="false">X-Mod</button><button data-panel="orbits" aria-pressed="false">Orbits</button></div>
+</section>
+</main>
+</div>
+<section class="library wrap" id="sounds">
+<div class="kicker"><b>01</b> Sound library</div>
+<div class="titles"><h2>148 sounds to explore.</h2><button class="textLink" data-film="pads"><svg><use href="#play"/></svg>Five pads on one chord · 0:50</button></div>
+<p class="collection">Start with 20 ASTRA originals or explore Constellation’s 110 binaural and 18 stereo patches.</p>
+<div class="tools"><label class="find"><svg><use href="#search"/></svg><input id="query" type="search" placeholder="Search by name, number or slot" aria-label="Search sounds"></label><select aria-label="Collection" id="collection"><option value="">All sounds</option><option value="bank">Constellation</option><option value="original">Originals</option></select><select aria-label="Sound family" id="family"><option value="">All families</option></select><select id="field" aria-label="Stereo mode"><option value="">All modes</option></select><button id="clear">Reset</button></div>
+<div class="soundGrid" id="grid"></div>
+<div class="pagination"><span id="total" aria-live="polite"></span><button id="back" aria-label="Previous page">←</button><span id="page"></span><button id="more" aria-label="Next page">→</button></div>
+</section>
+<section class="wrap infos">
+<div class="kicker"><b>02</b> Inside the instrument</div>
+<div class="features">
+<article><div class="detail artL"></div><h3>Two voices per note.</h3><p>Play a chord and each ear gets its own oscillator stack, filter and amplifier. Spread six detuned voices around a steady centre with Halo.</p></article>
+<article><div class="detail artM"></div><h3>Modulate both ways.</h3><p>Send phase, ring and colour modulation in either direction. Mute one engine to hear only what it does to the other.</p></article>
+<article><div class="detail artR"></div><h3>Draw it in space.</h3><p>Drag two sources on the radar. Give each a speed and a radius, then let one steer the other with its position or loudness.</p></article>
+</div></section>
+<section id="download"><div class="wrap">
+<div class="kicker"><b>03</b> Free download · Version 0.8.0</div><h2>Play ASTRA.</h2>
+<p>148 presets. Play with a MIDI keyboard, your computer keys or the built-in drone.</p>
+<div class="downloads">
+<a id="mac" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.0/PXL-ASTRA-macOS-arm64.zip"><svg><use href="#macIcon"/></svg><div><h3>Download for Mac</h3><span>Apple silicon · macOS 14.4+</span><span>Standalone, AU &amp; VST3 · Notarized</span></div><svg><use href="#arrow"/></svg></a>
+<a id="windows" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.0/PXL-ASTRA-Windows-x64.zip"><svg><use href="#win"/></svg><div><h3>Download for Windows</h3><span>Windows 10 / 11 · x64</span><span>Standalone &amp; VST3 · Unsigned</span></div><svg><use href="#arrow"/></svg></a>
+</div>
+<div class="meta"><a href="https://github.com/tomislavrupic/PXL-Astra/blob/main/Guide.md">Installation &amp; manual ↗</a><a href="https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.0">Release notes &amp; checksums ↗</a></div>
+</div></section>
+<footer class="wrap"><span>© Pixel Records</span><a href="#home">Back to top ↑</a></footer>
+<dialog id="viewer" aria-label="Instrument demo"><form method="dialog"><button aria-label="Close preview"><svg><use href="#close"/></svg></button></form><div class="cinema" hidden>
+<video controls playsinline></video>
+<section class="story">
+<div class="eyebrow"><span class="led"></span>PXL ASTRA</div>
+<h2 id="storyTitle"></h2>
+<p id="moment"></p>
+<div id="chapters" aria-label="Jump to a preset"></div>
+<a href="#download" class="primary"><svg><use href="#arrow"/></svg>Download free</a>
+</section>
+</div><img hidden alt="Expanded ASTRA view"></dialog>
+<div id="dock" hidden><button class="audition" aria-label="Pause"><svg><use href="#pause"/></svg></button><span></span><button id="dockNext" aria-label="Next sound"><svg><use href="#next"/></svg></button></div>
+<div id="error" role="alert" hidden></div>
+</body></html>
