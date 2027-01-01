@@ -7,8 +7,8 @@
 <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Astra/media/orbits.png">
 <meta name="theme-color" content="#090b13"><link rel="icon" href="media/icon.png">
 <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script src="sounds.js" defer></script><script src="player.js" defer></script>
+<link rel="stylesheet" href="style.css?v=film">
+<script src="sounds.js" defer></script><script src="player.js?v=film" defer></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -27,7 +27,7 @@
 <div class="universe" id="home">
 <canvas id="sky" aria-hidden="true"></canvas>
 <header class="wrap"><a class="brand" href="#home" aria-label="Pixel Records home"><svg viewBox="0 0 104 31"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M0 0H21Q34 0 34 11T21 22H9V31H0ZM9 8v6h12q4 0 4-3t-4-3ZM36 0h12l7 9 7-9h12L61 15l13 16H62l-7-9-7 9H36l13-16ZM78 0h9v23h17v8H78Z"/></svg><span>Pixel Records</span></a>
-<nav><a href="#sounds">Sounds</a><button data-film="flight">Watch demo</button><a href="#download" class="navDown">Download <svg><use href="#arrow"/></svg></a></nav></header>
+<nav><a href="#sounds">Sounds</a><button data-launch>Watch film</button><a href="#download" class="navDown">Download <svg><use href="#arrow"/></svg></a></nav></header>
 <main class="wrap hero">
 <section class="intro">
 <div class="eyebrow"><span class="led"></span>Binaural Synthesizer <b></b> V0.8.0</div>
@@ -45,7 +45,7 @@
 </div>
 <div class="caption"><span><svg><use href="#hp"/></svg>Headphones recommended</span><a href="#sounds">All 148 sounds ↘</a></div>
 </div>
-<div class="actions"><a href="#download" class="primary"><svg><use href="#arrow"/></svg>Download free</a><button data-film="flight" class="secondary"><svg><use href="#play"/></svg>Watch demo <small>0:30</small></button></div>
+<div class="actions"><a href="#download" class="primary"><svg><use href="#arrow"/></svg>Download free</a><button data-launch class="secondary"><svg><use href="#play"/></svg>Watch film <small>0:30</small></button></div>
 <div class="platform">macOS &amp; Windows <i></i> Standalone · AU · VST3</div>
 </section>
 <section class="instrument" aria-label="Instrument views">
@@ -63,7 +63,7 @@
 <div class="pagination"><span id="total" aria-live="polite"></span><button id="back" aria-label="Previous page">←</button><span id="page"></span><button id="more" aria-label="Next page">→</button></div>
 </section>
 <section class="wrap infos">
-<div class="kicker"><b>02</b> Inside the instrument</div>
+<div class="titles guided"><div class="kicker"><b>02</b> Inside the instrument</div><button class="textLink" data-film="flight"><svg><use href="#play"/></svg>Panel, X-Mod &amp; Orbits · 0:30</button></div>
 <div class="features">
 <article><div class="detail artL"></div><h3>Two voices per note.</h3><p>Play a chord and each ear gets its own oscillator stack, filter and amplifier. Spread six detuned voices around a steady centre with Halo.</p></article>
 <article><div class="detail artM"></div><h3>Modulate both ways.</h3><p>Send phase, ring and colour modulation in either direction. Mute one engine to hear only what it does to the other.</p></article>
@@ -89,6 +89,13 @@
 <a href="#download" class="primary"><svg><use href="#arrow"/></svg>Download free</a>
 </section>
 </div><img hidden alt="Expanded ASTRA view"></dialog>
+<dialog id="launch" aria-label="PXL ASTRA launch film">
+<form method="dialog"><button aria-label="Close film"><svg><use href="#close"/></svg></button></form>
+<video controls playsinline preload="none" src="media/sunrise.mp4" aria-label="Binary Sunrise, a 30-second animation with original music played on ASTRA">
+<track kind="captions" label="English" srclang="en" src="media/sunrise.vtt"></video>
+<div class="filmInfo"><div><strong>Binary Sunrise</strong><small>Original score performed with PXL ASTRA</small></div>
+<a href="media/sunrise.mp4" download="PXL ASTRA - Binary Sunrise.mp4"><svg><use href="#arrow"/></svg>Save film</a></div>
+</dialog>
 <div id="dock" hidden><button class="audition" aria-label="Pause"><svg><use href="#pause"/></svg></button><span></span><button id="dockNext" aria-label="Next sound"><svg><use href="#next"/></svg></button></div>
 <div id="error" role="alert" hidden></div>
 </body></html>

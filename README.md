@@ -2,7 +2,9 @@
 
 A binaural synthesizer from Pixel Records. Build a sound for each ear, let the two engines modulate each other, and move them independently around your head.
 
-**[Play all 148 sounds and watch both demos](https://tomislavrupic.github.io/PXL-Astra/)**
+**[Play all 148 sounds and watch the films](https://tomislavrupic.github.io/PXL-Astra/)**
+
+[Watch Binary Sunrise](https://tomislavrupic.github.io/PXL-Astra/media/sunrise.mp4) · A 30-second animation featuring an original score played on ASTRA.
 
 | Version 0.8.0 | Formats |
 | --- | --- |

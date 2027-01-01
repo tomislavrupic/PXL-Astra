@@ -1,6 +1,6 @@
 'use strict';
 const $=q=>document.querySelector(q), all=q=>[...document.querySelectorAll(q)];
-const player=new Audio(), viewer=$('#viewer'), movie=$('video'), big=$('#viewer img');
+const player=new Audio(), viewer=$('#viewer'), movie=$('#viewer video'), big=$('#viewer img');
 const order=[21,22,23,24,25,18,19,20,16,12,8].map(n=>sounds[n-1]);
 order.push(...sounds.filter(s=>!order.includes(s)));
 const state={sound:order[0],items:order,page:0,per:12};
@@ -168,3 +168,11 @@ big.onclick=()=>big.classList.toggle('zoomed');
 viewer.addEventListener('close',()=>{film=null;movie.pause();movie.removeAttribute('src');movie.load()});
 viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
 resize();load(state.sound,false);render();
+
+const launch=$('#launch'),trailer=$('#launch video');
+for(const button of all('[data-launch]'))button.onclick=()=>{
+ player.pause(); launch.showModal(); trailer.currentTime=0;
+ trailer.play().catch(()=>{});
+};
+launch.onclose=()=>trailer.pause();
+launch.onclick=e=>{if(e.target===launch)launch.close()};
