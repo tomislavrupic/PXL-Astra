@@ -2,6 +2,8 @@
 
 A binaural synthesizer from Pixel Records. Build a sound for each ear, let the two engines modulate each other, and move them independently around your head.
 
+**[Listen to Void Warranty and Night Relay](https://tomislavrupic.github.io/PXL-Astra/#demos)**
+
 **[Play all 160 sounds and watch the films](https://tomislavrupic.github.io/PXL-Astra/)**
 
 [Product sheet with six listening examples](PXL-ASTRA.pdf) · [Features and audio](https://tomislavrupic.github.io/PXL-Astra/#features)

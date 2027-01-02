@@ -7,8 +7,8 @@
 <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Astra/media/orbits.png">
 <meta name="theme-color" content="#090b13"><link rel="icon" href="media/icon.png">
 <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css?v=afterhours1">
-<script src="sounds.js?v=afterhours1" defer></script><script src="player.js?v=afterhours1" defer></script>
+<link rel="stylesheet" href="style.css?v=tracks1">
+<script src="sounds.js?v=afterhours1" defer></script><script src="player.js?v=tracks1" defer></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -27,7 +27,7 @@
 <div class="universe" id="home">
 <canvas id="sky" aria-hidden="true"></canvas>
 <header class="wrap"><a class="brand" href="#home" aria-label="Pixel Records home"><svg viewBox="0 0 104 31"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M0 0H21Q34 0 34 11T21 22H9V31H0ZM9 8v6h12q4 0 4-3t-4-3ZM36 0h12l7 9 7-9h12L61 15l13 16H62l-7-9-7 9H36l13-16ZM78 0h9v23h17v8H78Z"/></svg><span>Pixel Records</span></a>
-<nav><a href="#features">Features</a><a href="#sounds">Sounds</a><button data-launch>Watch film</button><a href="#download" class="navDown">Download <svg><use href="#arrow"/></svg></a></nav></header>
+<nav><a href="#demos">Demos</a><a href="#features">Features</a><a href="#sounds">Sounds</a><button data-launch>Watch film</button><a href="#download" class="navDown">Download <svg><use href="#arrow"/></svg></a></nav></header>
 <main class="wrap hero">
 <section class="intro">
 <div class="eyebrow"><span class="led"></span>Binaural Synthesizer <b></b> V0.8.0</div>
@@ -54,8 +54,37 @@
 </section>
 </main>
 </div>
+<section id="demos" class="library wrap" aria-labelledby="demosTitle">
+<div class="kicker"><b>01</b> Demo tracks</div>
+<div class="titles"><h2 id="demosTitle">Made with ASTRA.</h2><span class="phones"><svg><use href="#hp"/></svg> Listen on headphones</span></div>
+<p class="demoIntro">We recorded every sound, even the drums, with a development build of ASTRA 0.9.1.</p>
+<div class="demoPair">
+<article class="demo" id="void-warranty">
+<div class="demoHead"><button class="demoToggle" aria-label="Play Void Warranty"><svg><use href="#play"/></svg></button>
+<div><h3>Void Warranty</h3><span>160 BPM · 18 patches</span></div>
+<a href="media/void-warranty.mp3" download aria-label="Download Void Warranty as MP3"><svg><use href="#arrow"/></svg> MP3</a></div>
+<p>A bell riff gives way to snarling bass. The drums drop out and two engines race around your head.</p>
+<audio preload="none" src="media/void-warranty.mp3" aria-label="Void Warranty"></audio>
+<div class="demoWave"><canvas aria-hidden="true" data-bars="49 52 45 40 44 42 43 41 35 36 39 42 46 49 51 48 49 51 64 70 68 67 59 58 71 71 67 67 68 62 60 58 59 57 77 75 83 82 80 82 76 76 82 81 78 76 79 80 78 77 82 83 80 81 79 78 81 82 86 86 80 80 82 80 79 81 80 80 79 83 81 80 86 88 80 84 86 85 85 88 80 81 82 84 84 80 88 91 85 88 86 85 80 83 86 87 83 79 82 86 80 80 59 59 81 77 80 80 70 74 74 71 79 78 85 82 74 71 77 74 77 74 77 81 79 79 79 83 74 71 83 81 75 74 54 55 23 21 33 30 35 37 40 44 28 35 35 37 36 34 41 45 37 36 45 51 57 59 67 55 66 65 63 63 61 59 61 59 43 45 27 27 92 88 79 76 77 78 81 81 85 84 83 82 80 78 80 79 84 81 85 86 87 87 80 83 94 93 85 84 90 88 86 86 87 86 87 91 93 93 89 90 87 89 90 95 91 92 87 92 88 87 93 90 93 96 88 93 94 94 87 88 91 94 88 89 88 92 83 87 47 48 40 44 52 48 42 41 58 58 82 83 83 82 64 61 42 42 98 100 92 97 94 92 86 91 93 95 94 93 95 98 91 94 65 67 73 74 43 41 4 5 1 1 0 0 0 0"></canvas>
+<input type="range" min="0" max="100.5" step="0.1" value="0" aria-label="Seek through Void Warranty"></div>
+<div class="clock"><span>0:00</span><span>1:40</span></div>
+<div class="jump"><button data-cue="36"><time>0:36</time> Split Jaw</button><button data-cue="48"><time>0:48</time> Twin Cyclone</button><button data-cue="60"><time>1:00</time> Drop</button></div>
+</article>
+<article class="demo" id="night-relay">
+<div class="demoHead"><button class="demoToggle" aria-label="Play Night Relay"><svg><use href="#play"/></svg></button>
+<div><h3>Night Relay</h3><span>96 BPM · 12 patches</span></div>
+<a href="media/night-relay.mp3" download aria-label="Download Night Relay as MP3"><svg><use href="#arrow"/></svg> MP3</a></div>
+<p>Glass chords and a stepping bass line open into a weightless glide. Listen for the lead on the way back.</p>
+<audio preload="none" src="media/night-relay.mp3" aria-label="Night Relay"></audio>
+<div class="demoWave"><canvas aria-hidden="true" data-bars="59 65 78 75 74 79 63 73 66 64 48 57 64 73 72 73 60 70 56 66 45 51 64 71 73 77 74 70 67 68 68 60 57 58 74 65 79 77 77 61 74 64 56 53 53 60 59 61 58 63 54 58 54 54 51 53 57 61 63 73 46 53 49 52 55 55 56 58 59 61 55 60 51 58 59 49 61 61 54 56 72 69 42 40 51 53 58 55 74 81 65 62 71 72 58 61 63 68 75 75 74 64 67 69 39 41 53 53 56 62 76 77 72 66 74 80 57 56 62 63 72 61 56 53 80 80 80 84 77 83 60 69 77 79 91 92 87 81 82 80 74 65 83 83 90 82 74 84 76 83 68 73 72 84 89 98 90 89 82 93 81 89 58 70 74 80 70 76 63 60 62 50 55 56 69 81 67 67 79 84 67 73 65 70 62 69 78 83 68 71 54 56 41 46 57 60 69 79 73 73 73 78 70 69 59 65 66 63 63 52 72 72 76 90 72 77 81 73 74 89 80 89 83 88 67 81 80 67 77 86 90 89 87 89 56 55 58 64 63 68 85 89 89 88 85 93 73 74 69 76 94 91 85 82 100 94 94 96 91 88 73 69 66 77 70 76 67 74 60 81 40 61 13 23 4 7 1 2 0 1 0 0 0 0 0 0 0 0"></canvas>
+<input type="range" min="0" max="66.25" step="0.1" value="0" aria-label="Seek through Night Relay"></div>
+<div class="clock"><span>0:00</span><span>1:06</span></div>
+<div class="jump"><button data-cue="10"><time>0:10</time> Pulse Rail</button><button data-cue="30"><time>0:30</time> Orbit</button><button data-cue="40"><time>0:40</time> Lead</button></div>
+</article>
+</div>
+</section>
 <section class="library wrap" id="sounds">
-<div class="kicker"><b>01</b> Sound library</div>
+<div class="kicker"><b>02</b> Sound library</div>
 <div class="titles"><h2>160 sounds to explore.</h2><button class="textLink" data-film="pads"><svg><use href="#play"/></svg>Five pads on one chord · 0:50</button></div>
 <p class="collection">The first 12 sounds are from <strong>After Hours</strong>. Play a bouncing arpeggio, glass mallets or a sliding lead, then browse the 148 built-in presets.</p>
 <div class="extraPack"><a class="textLink" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.1-blood.1/PXL-ASTRA-After-Hours.zip"><svg><use href="#arrow"/></svg>Download After Hours · Mac &amp; Windows</a><span>Unzip, click the preset name and choose Open patch…</span></div>
@@ -64,7 +93,7 @@
 <div class="pagination"><span id="total" aria-live="polite"></span><button id="back" aria-label="Previous page">←</button><span id="page"></span><button id="more" aria-label="Next page">→</button></div>
 </section>
 <section class="wrap infos" id="features">
-<div class="titles guided"><div class="kicker"><b>02</b> Sound design</div><button class="textLink" data-film="flight"><svg><use href="#play"/></svg>Panel, X-Mod &amp; Orbits · 0:30</button></div>
+<div class="titles guided"><div class="kicker"><b>03</b> Sound design</div><button class="textLink" data-film="flight"><svg><use href="#play"/></svg>Panel, X-Mod &amp; Orbits · 0:30</button></div>
 <div class="titles"><h2>Inside the signal path.</h2><a class="textLink" href="PXL-ASTRA.pdf"><svg><use href="#arrow"/></svg>Product sheet · PDF</a></div>
 <p class="collection">Select a preset below to hear each feature in a stereo mix.</p>
 <div class="features">
@@ -76,7 +105,7 @@
 <article><div class="detail artR"></div><h3>Stereo motion</h3><p>Pan across speakers or use Space for head shadow and delay. Orbit each engine independently at up to 30 RPM.</p><button class="textLink listen" data-id="15" aria-pressed="false"><svg><use href="#play"/></svg>15 · Twin Moons</button></article>
 </div></section>
 <section id="download"><div class="wrap">
-<div class="kicker"><b>03</b> Free download · Version 0.8.0</div><h2>Play ASTRA.</h2>
+<div class="kicker"><b>04</b> Free download · Version 0.8.0</div><h2>Play ASTRA.</h2>
 <p>148 built-in presets plus 12 extra patches in After Hours. Play with a MIDI keyboard, your computer keys or the built-in drone.</p>
 <div class="downloads">
 <a id="mac" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.0/PXL-ASTRA-macOS-arm64.zip"><svg><use href="#macIcon"/></svg><div><h3>Download for Mac</h3><span>Apple silicon · macOS 14.4+</span><span>Standalone, AU &amp; VST3 · Notarized</span></div><svg><use href="#arrow"/></svg></a>

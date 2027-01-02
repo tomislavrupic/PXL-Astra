@@ -176,3 +176,54 @@ for(const button of all('[data-launch]'))button.onclick=()=>{
 };
 launch.onclose=()=>trailer.pause();
 launch.onclick=e=>{if(e.target===launch)launch.close()};
+
+// Full tracks have their own timelines. Only one preview, film or song plays at a time.
+const sources=[player,movie,trailer,...all('.demo audio')];
+for(const source of sources)source.addEventListener('play',()=>{
+ if(!source.paused)for(const other of sources)if(other!==source)other.pause();
+});
+function demoTime(s){return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')}
+for(const card of all('.demo')){
+ const find=q=>card.querySelector(q);
+ const audio=find('audio'),btn=find('.demoToggle'),range=find('input'),wave=find('canvas');
+ const title=find('h3').textContent,clock=find('.clock span');
+ const levels=wave.dataset.bars.split(' ').map(Number);
+ const accent=getComputedStyle(card).getPropertyValue('--accent').trim();
+ let graph;
+ function paint(){
+   const current=audio.currentTime;
+   clock.textContent=demoTime(current);
+   range.value=current;
+   range.setAttribute('aria-valuetext',demoTime(current)+' of '+demoTime(+range.max));
+   if(!graph)return;
+   const [ctx,w,h]=graph,step=w/(levels.length/2),x=w*current/Number(range.max);
+   ctx.clearRect(0,0,w,h);
+   for(let i=0;i<levels.length;i+=2){
+     const left=i/2*step,top=levels[i]*.47*h/100,bottom=levels[i+1]*.47*h/100;
+     ctx.fillStyle=left<x?'#fff5e0':accent;
+     ctx.fillRect(left,h/2-top,step*.68,Math.max(1,top+bottom));
+   }
+   ctx.fillStyle='#fff5e0';ctx.fillRect(x,0,1.5,h);
+ }
+ new ResizeObserver(()=>{graph=setup(wave);paint()}).observe(wave);
+ function updateDemo(){
+   const action=audio.paused?'Play':'Pause';
+   btn.setAttribute('aria-label',action+' '+title);
+   btn.innerHTML=icon(audio.paused?'play':'pause');
+   paint();
+ }
+ function start(){
+   audio.play().catch(e=>{
+     if(e.name==='AbortError')return;
+     const alert=$('#error');alert.hidden=false;alert.textContent='Could not play '+title+'. Try the MP3 link.';
+     clearTimeout(errorTimer);errorTimer=setTimeout(()=>alert.hidden=true,4500);
+   });
+ }
+ btn.onclick=()=>audio.paused?start():audio.pause();
+ for(const event of ['play','pause','ended'])audio.addEventListener(event,updateDemo);
+ audio.addEventListener('timeupdate',paint);
+ range.oninput=()=>{audio.currentTime=+range.value;paint()};
+ for(const cue of card.querySelectorAll('[data-cue]'))cue.onclick=()=>{
+   audio.currentTime=+cue.dataset.cue;start();
+ };
+}
