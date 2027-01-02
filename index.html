@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PXL ASTRA — Binaural synthesizer · Pixel Records</title>
-<meta name="description" content="Play 148 sounds from PXL ASTRA. Two independent synth engines for your left and right ears. Standalone and plug-in downloads for Mac and Windows.">
+<meta name="description" content="Play 160 sounds from PXL ASTRA. Two independent synth engines for your left and right ears. Standalone and plug-in downloads for Mac and Windows.">
 <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Astra/media/orbits.png">
 <meta name="theme-color" content="#090b13"><link rel="icon" href="media/icon.png">
 <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css?v=listen1">
-<script src="sounds.js" defer></script><script src="player.js?v=listen1" defer></script>
+<link rel="stylesheet" href="style.css?v=afterhours1">
+<script src="sounds.js?v=afterhours1" defer></script><script src="player.js?v=afterhours1" defer></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -43,9 +43,9 @@
 <div class="wave"><canvas id="waveform" aria-hidden="true"></canvas><input id="scrub" aria-label="Seek through sound" type="range" min="0" max="6" step=".01" value="0"></div></div>
 <div class="skip"><button id="prevSound" aria-label="Previous sound"><svg><use href="#prev"/></svg></button><button id="nextSound" aria-label="Next sound"><svg><use href="#next"/></svg></button></div>
 </div>
-<div class="caption"><span><svg><use href="#hp"/></svg>Headphones recommended</span><a href="#sounds">All 148 sounds ↘</a></div>
+<div class="caption"><span><svg><use href="#hp"/></svg>Headphones recommended</span><a href="#sounds">All 160 sounds ↘</a></div>
 </div>
-<div class="actions"><a href="#download" class="primary"><svg><use href="#arrow"/></svg>Download free</a><button data-launch class="secondary"><svg><use href="#play"/></svg>Watch film <small>0:30</small></button></div>
+<div class="actions"><a href="#download" class="primary"><svg><use href="#arrow"/></svg>Download free</a><button data-launch class="secondary"><svg><use href="#play"/></svg>Watch film <small>0:44</small></button></div>
 <div class="platform">macOS &amp; Windows <i></i> Standalone · AU · VST3</div>
 </section>
 <section class="instrument" aria-label="Instrument views">
@@ -56,9 +56,10 @@
 </div>
 <section class="library wrap" id="sounds">
 <div class="kicker"><b>01</b> Sound library</div>
-<div class="titles"><h2>148 sounds to explore.</h2><button class="textLink" data-film="pads"><svg><use href="#play"/></svg>Five pads on one chord · 0:50</button></div>
-<p class="collection">Start with 20 ASTRA originals or explore Constellation’s 110 binaural and 18 stereo patches.</p>
-<div class="tools"><label class="find"><svg><use href="#search"/></svg><input id="query" type="search" placeholder="Search by name, number or slot" aria-label="Search sounds"></label><select aria-label="Collection" id="collection"><option value="">All sounds</option><option value="bank">Constellation</option><option value="original">Originals</option></select><select aria-label="Sound family" id="family"><option value="">All families</option></select><select id="field" aria-label="Stereo mode"><option value="">All modes</option></select><button id="clear">Reset</button></div>
+<div class="titles"><h2>160 sounds to explore.</h2><button class="textLink" data-film="pads"><svg><use href="#play"/></svg>Five pads on one chord · 0:50</button></div>
+<p class="collection">The first 12 sounds are from <strong>After Hours</strong>. Play a bouncing arpeggio, glass mallets or a sliding lead, then browse the 148 built-in presets.</p>
+<div class="extraPack"><a class="textLink" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.1-blood.1/PXL-ASTRA-After-Hours.zip"><svg><use href="#arrow"/></svg>Download After Hours · Mac &amp; Windows</a><span>Unzip, click the preset name and choose Open patch…</span></div>
+<div class="tools"><label class="find"><svg><use href="#search"/></svg><input id="query" type="search" placeholder="Search by name, number or slot" aria-label="Search sounds"></label><select aria-label="Collection" id="collection"><option value="">All sounds</option><option value="after">After Hours</option><option value="bank">Constellation</option><option value="original">Originals</option></select><select aria-label="Sound family" id="family"><option value="">All families</option></select><select id="field" aria-label="Stereo mode"><option value="">All modes</option></select><button id="clear">Reset</button></div>
 <div class="soundGrid" id="grid"></div>
 <div class="pagination"><span id="total" aria-live="polite"></span><button id="back" aria-label="Previous page">←</button><span id="page"></span><button id="more" aria-label="Next page">→</button></div>
 </section>
@@ -76,16 +77,16 @@
 </div></section>
 <section id="download"><div class="wrap">
 <div class="kicker"><b>03</b> Free download · Version 0.8.0</div><h2>Play ASTRA.</h2>
-<p>148 presets. Play with a MIDI keyboard, your computer keys or the built-in drone.</p>
+<p>148 built-in presets plus 12 extra patches in After Hours. Play with a MIDI keyboard, your computer keys or the built-in drone.</p>
 <div class="downloads">
 <a id="mac" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.0/PXL-ASTRA-macOS-arm64.zip"><svg><use href="#macIcon"/></svg><div><h3>Download for Mac</h3><span>Apple silicon · macOS 14.4+</span><span>Standalone, AU &amp; VST3 · Notarized</span></div><svg><use href="#arrow"/></svg></a>
 <a id="windows" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.0/PXL-ASTRA-Windows-x64.zip"><svg><use href="#win"/></svg><div><h3>Download for Windows</h3><span>Windows 10 / 11 · x64</span><span>Standalone &amp; VST3 · Unsigned</span></div><svg><use href="#arrow"/></svg></a>
 </div>
 <aside id="blood"><div><h3>Blood preview <small>0.8.1 / Apple silicon</small></h3>
 <p>Both oscillator banks, the Halo stacks and binaural processing now run in Blood. Try the standalone app first. The plug-ins share IDs with the stable build.</p>
-<p>Developer ID signed. This preview has not been notarized and macOS may block it.</p></div>
-<a class="textLink" href="https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.1-blood.1">Get the Mac preview ↗</a></aside>
-<div class="meta"><a href="PXL-ASTRA.pdf">Product sheet · PDF</a><a href="https://github.com/tomislavrupic/PXL-Astra/blob/main/Guide.md">Installation &amp; manual ↗</a><a href="https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.0">Release notes &amp; checksums ↗</a></div>
+<p>Signed and notarized by Apple · macOS 14.4+ · Standalone, AU and VST3</p></div>
+<a class="textLink" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.1-blood.1/PXL-ASTRA-Blood-macOS-arm64.zip"><svg><use href="#arrow"/></svg>Download Blood for Mac</a></aside>
+<div class="meta"><a href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.1-blood.1/PXL-ASTRA-After-Hours.zip">After Hours · 12 patches</a><a href="https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.1-blood.1">Blood notes &amp; checksums ↗</a><a href="PXL-ASTRA.pdf">Product sheet · PDF</a><a href="https://github.com/tomislavrupic/PXL-Astra/blob/main/Guide.md">Installation &amp; manual ↗</a><a href="https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.0">Stable release notes ↗</a></div>
 </div></section>
 <footer class="wrap"><span>© Pixel Records</span><a href="#home">Back to top ↑</a></footer>
 <dialog id="viewer" aria-label="Instrument demo"><form method="dialog"><button aria-label="Close preview"><svg><use href="#close"/></svg></button></form><div class="cinema" hidden>
@@ -100,10 +101,10 @@
 </div><img hidden alt="Expanded ASTRA view"></dialog>
 <dialog id="launch" aria-label="PXL ASTRA launch film">
 <form method="dialog"><button aria-label="Close film"><svg><use href="#close"/></svg></button></form>
-<video controls playsinline preload="none" src="media/sunrise.mp4" aria-label="Binary Sunrise, a 30-second animation with original music played on ASTRA">
-<track kind="captions" label="English" srclang="en" src="media/sunrise.vtt"></video>
-<div class="filmInfo"><div><strong>Binary Sunrise</strong><small>Original score performed with PXL ASTRA</small></div>
-<a href="media/sunrise.mp4" download="PXL ASTRA - Binary Sunrise.mp4"><svg><use href="#arrow"/></svg>Save film</a></div>
+<video controls playsinline preload="none" src="media/containment-v3.mp4" aria-label="Containment, a 44-second ASTRA film">
+<track kind="captions" label="English" srclang="en" src="media/containment-v3.vtt"></video>
+<div class="filmInfo"><div><strong>Containment</strong><small>PXL ASTRA · The Middle C Incident</small></div>
+<a href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.1-blood.1/PXL-ASTRA-Containment-V3.mp4"><svg><use href="#arrow"/></svg>Save film</a></div>
 </dialog>
 <div id="dock" hidden><button class="audition" aria-label="Pause"><svg><use href="#pause"/></svg></button><span></span><button id="dockNext" aria-label="Next sound"><svg><use href="#next"/></svg></button></div>
 <div id="error" role="alert" hidden></div>

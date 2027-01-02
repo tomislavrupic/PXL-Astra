@@ -160,3 +160,8 @@ dialog img{cursor:zoom-in}dialog img.zoomed{max-height:none;max-width:none;width
 @media(max-width:790px){#blood{align-items:flex-start;flex-direction:column;gap:18px}}
 @media(max-width:480px){nav{gap:12px;font-size:12px}.brand svg{width:48px}.navDown{padding:7px}.navDown svg{display:none}}
 .infos .collection{margin-bottom:20px}
+
+.extraPack{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;margin-top:22px}
+.extraPack span{font-size:14px;color:var(--muted)}
+.extraPack a{font-weight:550}
+#blood .textLink svg{width:17px}

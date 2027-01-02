@@ -1,4 +1,4 @@
-# PXL ASTRA 0.8.0
+# PXL ASTRA 0.8.0 and 0.8.1 Blood preview
 
 [Listen to the library](https://tomislavrupic.github.io/PXL-Astra/#sounds) · [Download ASTRA](https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.0)
 
@@ -14,7 +14,7 @@ Download the ZIP for your platform and extract it first. You can install just th
 
 ### Mac · Apple silicon · macOS 14.4 or newer
 
-The stable 0.8.0 app and both plug-ins are signed and notarized. The separate [Blood preview](https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.1-blood.1) for Apple silicon is Developer ID signed and has not been notarized. macOS may block the preview. Its plug-ins replace the stable formats if installed. In Finder press **Shift–Command–G** to open each destination. Create any missing plug-in folders.
+The stable 0.8.0 app and both plug-ins are signed and notarized. The separate [Blood preview](https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.1-blood.1) for Apple silicon is also Developer ID signed and notarized by Apple. Its plug-ins replace the stable formats if installed. In Finder press **Shift–Command–G** to open each destination. Create any missing plug-in folders.
 
 | Item | Destination |
 | --- | --- |
@@ -66,6 +66,12 @@ Click either deck name and choose **Halo, envelope and arpeggio…** or press **
 Press **R** and click **VC-03** on each side to cycle through Off, Trim, Warm and Worn. Each note has separate pitch drift, filter variation and amplifier saturation for the left and right engines. In **16 Blood Orbit**, the left uses Warm and the right uses Worn. The rack's **Drift** control changes tone colour. It leaves oscillator tuning alone.
 
 The bottom three rows are shared. Shape decay and sustain, add glide, choose Poly, Solo or Legato, adjust the main and twin sources, or turn on the arpeggiator. Click choices to step forward and right-click to go back. For the arpeggiator, play held notes instead of the drone.
+
+## After Hours
+
+[Download the 12 extra patches](https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.1-blood.1/PXL-ASTRA-After-Hours.zip) for Mac or Windows. They also come in the notarized Mac preview ZIP. Extract the folder, click the preset name in ASTRA and choose **Open patch...** to load any of the files. Numbers 149 to 160 identify these examples on the website. They do not change the 148 built-in slots.
+
+Try **149 Rubber Sole** on low keys, a held minor chord with **151 Fire Escape**, or overlapping notes with **152 Night Bus**. See the included Read Me for playing tips on all 12.
 
 ## Library and files
 

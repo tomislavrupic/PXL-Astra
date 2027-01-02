@@ -1,7 +1,7 @@
 'use strict';
 const $=q=>document.querySelector(q), all=q=>[...document.querySelectorAll(q)];
 const player=new Audio(), viewer=$('#viewer'), movie=$('#viewer video'), big=$('#viewer img');
-const order=[21,22,23,24,25,18,19,20,16,12,8].map(n=>sounds[n-1]);
+const order=[149,150,151,152,153,154,155,156,157,158,159,160,21,16,12,8,27,19,10,23,7,18,25,13].map(n=>sounds[n-1]);
 order.push(...sounds.filter(s=>!order.includes(s)));
 const state={sound:order[0],items:order,page:0,per:12};
 const icon=id=>'<svg aria-hidden="true"><use href="#'+id+'"/></svg>';
@@ -95,8 +95,8 @@ for(const k of ['family','field']){
 $('#collection').onchange=filter;
 function filter(){
  const q=$('#query').value.toLowerCase().trim();
- state.items=order.filter(s=>(!$('#collection').value||$('#collection').value===(s.slot?'bank':'original'))&&(!$('#family').value||s.family===$('#family').value)&&(!$('#field').value||s.field===$('#field').value)
- &&[fmt(s.id),s.name.toLowerCase(),s.slot.toLowerCase()].some(v=>v.includes(q)));
+ state.items=order.filter(s=>(!$('#collection').value||$('#collection').value===(s.pack?'after':s.slot?'bank':'original'))&&(!$('#family').value||s.family===$('#family').value)&&(!$('#field').value||s.field===$('#field').value)
+ &&[fmt(s.id),s.name.toLowerCase(),s.slot.toLowerCase(),(s.pack||'').toLowerCase()].some(v=>v.includes(q)));
  state.page=0;render();
 }
 function render(){
