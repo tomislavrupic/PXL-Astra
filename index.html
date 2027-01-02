@@ -7,8 +7,8 @@
 <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Astra/media/orbits.png">
 <meta name="theme-color" content="#090b13"><link rel="icon" href="media/icon.png">
 <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css?v=film">
-<script src="sounds.js" defer></script><script src="player.js?v=film" defer></script>
+<link rel="stylesheet" href="style.css?v=listen1">
+<script src="sounds.js" defer></script><script src="player.js?v=listen1" defer></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -27,7 +27,7 @@
 <div class="universe" id="home">
 <canvas id="sky" aria-hidden="true"></canvas>
 <header class="wrap"><a class="brand" href="#home" aria-label="Pixel Records home"><svg viewBox="0 0 104 31"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M0 0H21Q34 0 34 11T21 22H9V31H0ZM9 8v6h12q4 0 4-3t-4-3ZM36 0h12l7 9 7-9h12L61 15l13 16H62l-7-9-7 9H36l13-16ZM78 0h9v23h17v8H78Z"/></svg><span>Pixel Records</span></a>
-<nav><a href="#sounds">Sounds</a><button data-launch>Watch film</button><a href="#download" class="navDown">Download <svg><use href="#arrow"/></svg></a></nav></header>
+<nav><a href="#features">Features</a><a href="#sounds">Sounds</a><button data-launch>Watch film</button><a href="#download" class="navDown">Download <svg><use href="#arrow"/></svg></a></nav></header>
 <main class="wrap hero">
 <section class="intro">
 <div class="eyebrow"><span class="led"></span>Binaural Synthesizer <b></b> V0.8.0</div>
@@ -62,12 +62,17 @@
 <div class="soundGrid" id="grid"></div>
 <div class="pagination"><span id="total" aria-live="polite"></span><button id="back" aria-label="Previous page">←</button><span id="page"></span><button id="more" aria-label="Next page">→</button></div>
 </section>
-<section class="wrap infos">
-<div class="titles guided"><div class="kicker"><b>02</b> Inside the instrument</div><button class="textLink" data-film="flight"><svg><use href="#play"/></svg>Panel, X-Mod &amp; Orbits · 0:30</button></div>
+<section class="wrap infos" id="features">
+<div class="titles guided"><div class="kicker"><b>02</b> Sound design</div><button class="textLink" data-film="flight"><svg><use href="#play"/></svg>Panel, X-Mod &amp; Orbits · 0:30</button></div>
+<div class="titles"><h2>Inside the signal path.</h2><a class="textLink" href="PXL-ASTRA.pdf"><svg><use href="#arrow"/></svg>Product sheet · PDF</a></div>
+<p class="collection">Select a preset below to hear each feature in a stereo mix.</p>
 <div class="features">
-<article><div class="detail artL"></div><h3>Two voices per note.</h3><p>Play a chord and each ear gets its own oscillator stack, filter and amplifier. Spread six detuned voices around a steady centre with Halo.</p></article>
-<article><div class="detail artM"></div><h3>Modulate both ways.</h3><p>Send phase, ring and colour modulation in either direction. Mute one engine to hear only what it does to the other.</p></article>
-<article><div class="detail artR"></div><h3>Draw it in space.</h3><p>Drag two sources on the radar. Give each a speed and a radius, then let one steer the other with its position or loudness.</p></article>
+<article><div class="detail artL"></div><h3>Oscillators</h3><p>Pick Prism, Vocalis, Pulsar or Silica for each ear. Drag right for colour and up to bring in more of the 16 partials.</p><button class="textLink listen" data-id="8" aria-pressed="false"><svg><use href="#play"/></svg>08 · Plasma Tide</button></article>
+<article><div class="detail artHalo"></div><h3>Halo stack</h3><p>Surround a steady centre with six detuned oscillators. Morph from saw to square to triangle, then blend in a second oscillator.</p><button class="textLink listen" data-id="21" aria-pressed="false"><svg><use href="#play"/></svg>21 · Cinema Air</button></article>
+<article><div class="detail artFilter"></div><h3>Filters</h3><p>Bloom moves the resonant low-pass filter as notes unfold. Trim the highs and lows on each side with two more filters.</p><button class="textLink listen" data-id="23" aria-pressed="false"><svg><use href="#play"/></svg>23 · Front Light</button></article>
+<article><div class="detail artAmp"></div><h3>Amp &amp; drift</h3><p>Shape attack, decay, sustain and release. VC-03 adds pitch drift, filter variation and a saturating amplifier to each side of every note.</p><button class="textLink listen" data-id="16" aria-pressed="false"><svg><use href="#play"/></svg>16 · Blood Orbit</button></article>
+<article><div class="detail artM"></div><h3>Effects &amp; X-Mod</h3><p>Add drive and chorus, then dial in an 80 to 600 ms echo. Send phase, ring or colour modulation from either engine to the other.</p><button class="textLink listen" data-id="12" aria-pressed="false"><svg><use href="#play"/></svg>12 · Mirror Fire</button></article>
+<article><div class="detail artR"></div><h3>Stereo motion</h3><p>Pan across speakers or use Space for head shadow and delay. Orbit each engine independently at up to 30 RPM.</p><button class="textLink listen" data-id="15" aria-pressed="false"><svg><use href="#play"/></svg>15 · Twin Moons</button></article>
 </div></section>
 <section id="download"><div class="wrap">
 <div class="kicker"><b>03</b> Free download · Version 0.8.0</div><h2>Play ASTRA.</h2>
@@ -76,7 +81,11 @@
 <a id="mac" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.0/PXL-ASTRA-macOS-arm64.zip"><svg><use href="#macIcon"/></svg><div><h3>Download for Mac</h3><span>Apple silicon · macOS 14.4+</span><span>Standalone, AU &amp; VST3 · Notarized</span></div><svg><use href="#arrow"/></svg></a>
 <a id="windows" href="https://github.com/tomislavrupic/PXL-Astra/releases/download/v0.8.0/PXL-ASTRA-Windows-x64.zip"><svg><use href="#win"/></svg><div><h3>Download for Windows</h3><span>Windows 10 / 11 · x64</span><span>Standalone &amp; VST3 · Unsigned</span></div><svg><use href="#arrow"/></svg></a>
 </div>
-<div class="meta"><a href="https://github.com/tomislavrupic/PXL-Astra/blob/main/Guide.md">Installation &amp; manual ↗</a><a href="https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.0">Release notes &amp; checksums ↗</a></div>
+<aside id="blood"><div><h3>Blood preview <small>0.8.1 / Apple silicon</small></h3>
+<p>Both oscillator banks, the Halo stacks and binaural processing now run in Blood. Try the standalone app first. The plug-ins share IDs with the stable build.</p>
+<p>Developer ID signed. This preview has not been notarized and macOS may block it.</p></div>
+<a class="textLink" href="https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.1-blood.1">Get the Mac preview ↗</a></aside>
+<div class="meta"><a href="PXL-ASTRA.pdf">Product sheet · PDF</a><a href="https://github.com/tomislavrupic/PXL-Astra/blob/main/Guide.md">Installation &amp; manual ↗</a><a href="https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.0">Release notes &amp; checksums ↗</a></div>
 </div></section>
 <footer class="wrap"><span>© Pixel Records</span><a href="#home">Back to top ↑</a></footer>
 <dialog id="viewer" aria-label="Instrument demo"><form method="dialog"><button aria-label="Close preview"><svg><use href="#close"/></svg></button></form><div class="cinema" hidden>

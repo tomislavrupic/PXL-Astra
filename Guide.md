@@ -14,7 +14,7 @@ Download the ZIP for your platform and extract it first. You can install just th
 
 ### Mac · Apple silicon · macOS 14.4 or newer
 
-The app and both plug-ins are signed and notarized. In Finder press **Shift–Command–G** to open each destination. Create any missing plug-in folders.
+The stable 0.8.0 app and both plug-ins are signed and notarized. The separate [Blood preview](https://github.com/tomislavrupic/PXL-Astra/releases/tag/v0.8.1-blood.1) for Apple silicon is Developer ID signed and has not been notarized. macOS may block the preview. Its plug-ins replace the stable formats if installed. In Finder press **Shift–Command–G** to open each destination. Create any missing plug-in folders.
 
 | Item | Destination |
 | --- | --- |
@@ -62,6 +62,8 @@ The headphone model uses a fixed listener with a far-ear delay up to 0.65 ms, he
 ### Halo, analog colour and performance
 
 Click either deck name and choose **Halo, envelope and arpeggio…** or press **Tab** to cycle racks. Use the left and right racks to shape each stack separately. **Halo stack** blends in seven oscillators. **Spread** detunes the six outer voices, **Bloom** animates the filter, and **Chorus** adds moving delays. Try the VC-03 circuit settings on the Orbits page for variations in pitch, filter and amplifier response.
+
+Press **R** and click **VC-03** on each side to cycle through Off, Trim, Warm and Worn. Each note has separate pitch drift, filter variation and amplifier saturation for the left and right engines. In **16 Blood Orbit**, the left uses Warm and the right uses Worn. The rack's **Drift** control changes tone colour. It leaves oscillator tuning alone.
 
 The bottom three rows are shared. Shape decay and sustain, add glide, choose Poly, Solo or Legato, adjust the main and twin sources, or turn on the arpeggiator. Click choices to step forward and right-click to go back. For the arpeggiator, play held notes instead of the drone.
 

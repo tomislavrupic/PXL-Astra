@@ -55,7 +55,7 @@ function update(){
  for(let b of all('.audition')){b.innerHTML=icon(playing?'pause':'play');b.setAttribute('aria-label',(playing?'Pause ':'Play ')+s.name)}
  $('#dock span').textContent=s.name;
  $('#dock').hidden=!playing||$('.screen').getBoundingClientRect().bottom>0;
- for(let b of all('#grid button')){
+ for(let b of all('#grid button, .listen')){
    const active=Number(b.dataset.id)===s.id;
    b.classList.toggle('isOn',active);b.querySelector('use').setAttribute('href',active&&playing?'#pause':'#play');
    b.setAttribute('aria-pressed',active&&playing?'true':'false');
@@ -102,7 +102,7 @@ function filter(){
 function render(){
  const first=state.page*state.per,arr=state.items.slice(first,first+state.per);
  $('#grid').innerHTML=arr.map(s=>'<button data-id="'+s.id+'">'+icon('play')+'<em>'+fmt(s.id)+'</em><span><b>'+s.name+'</b><small>'+s.family+' · '+s.field+(s.slot?' · '+s.slot:'')+'</small></span></button>').join('');
- all('#grid button').forEach(b=>b.onclick=()=>+b.dataset.id===state.sound.id?toggle():load(sounds[+b.dataset.id-1]));
+ all('#grid button, .listen').forEach(b=>b.onclick=()=>+b.dataset.id===state.sound.id?toggle():load(sounds[+b.dataset.id-1]));
  const n=state.items.length;
  $('#total').textContent=n?(first+1)+'–'+(first+arr.length)+' of '+n:'No sounds found';
  $('#page').textContent=n?(state.page+1)+' / '+Math.ceil(n/state.per):'';
